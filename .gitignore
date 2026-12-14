@@ -1,0 +1,165 @@
+# ===========================================
+
+# PYTHON / DJANGO
+
+# ===========================================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Django stuff
+
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+celerybeat-schedule.*
+
+# Migrations (optional: keep if needed)
+
+**/migrations/*
+!**/migrations/**init**.py
+
+# ===========================================
+
+# VIRTUAL ENVIRONMENTS
+
+# ===========================================
+
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# ===========================================
+
+# ENV VARIABLES / SECRETS
+
+# ===========================================
+
+.20260319
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+secrets.json
+
+# ===========================================
+
+# DJANGO STATIC & MEDIA
+
+# ===========================================
+
+staticfiles/
+media/
+
+# ===========================================
+
+# LOGS (IMPORTANT FOR YOUR PROJECT)
+
+# ===========================================
+
+logs/
+*.log
+*.log.*
+*.out
+
+# Zeek logs
+
+*.zeek
+*.bro
+conn.log*
+dns.log*
+http.log*
+ssl.log*
+
+# PCAP files (VERY LARGE)
+
+*.pcap
+*.pcapng
+*.cap
+
+# ===========================================
+
+# NODE / FRONTEND (if using React/Vite)
+
+# ===========================================
+
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# ===========================================
+
+# TESTING / COVERAGE
+
+# ===========================================
+
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# ===========================================
+
+# IDE / EDITOR
+
+# ===========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===========================================
+
+# OS FILES
+
+# ===========================================
+
+.DS_Store
+Thumbs.db
+
+# ===========================================
+
+# CACHE / TEMP
+
+# ===========================================
+
+*.cache
+*.tmp
+*.bak
+
+# ===========================================
+
+# TOKEN CACHE (YOUR SCRIPT)
+
+# ===========================================
+
+.wifi_threat_detection_token
+
+# ===========================================
+
+# DOCKER (if used)
+
+# ===========================================
+
+*.pid
+*.seed
+
+# ===========================================
+
+# CUSTOM PROJECT FILES
+
+# ===========================================
+
+uploads/
+tmp/
+buffer.log

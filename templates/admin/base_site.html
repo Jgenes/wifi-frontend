@@ -1,0 +1,23 @@
+{% extends "admin/base_site.html" %}
+{% load static %}
+
+{% block title %}WiFi Threat Detection Admin{% endblock %}
+
+{% block branding %}
+<h1 id="site-name">
+    <a href="{% url 'admin:index' %}">
+        WiFi Threat Detection Admin
+    </a>
+</h1>
+{% endblock %}
+
+{% block extrastyle %}
+<style>
+    #header {
+        background: #1a1a2e;
+    }
+    .module h2, .module caption, .inline-group h2 {
+        background: #16213e;
+    }
+</style>
+{% endblock %}

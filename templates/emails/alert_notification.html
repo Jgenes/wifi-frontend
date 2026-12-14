@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Security Alert Notification</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+            background: #f9f9f9;
+        }
+        .alert-box {
+            padding: 15px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        .critical { background: #fee; border-left: 4px solid #c00; }
+        .high { background: #fff3e0; border-left: 4px solid #ff9800; }
+        .medium { background: #fff8e1; border-left: 4px solid #ffc107; }
+        .low { background: #e8f5e9; border-left: 4px solid #4caf50; }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 12px;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #1a1a2e;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Security Alert</h1>
+    </div>
+    <div class="content">
+        <div class="alert-box {{ alert.severity|lower }}">
+            <h2>{{ alert.title }}</h2>
+            <p><strong>Severity:</strong> {{ alert.severity }}</p>
+            <p><strong>Risk Score:</strong> {{ alert.risk_score|floatformat:2 }}%</p>
+            <p><strong>Alert ID:</strong> {{ alert.alert_id }}</p>
+            <p><strong>Time:</strong> {{ alert.created_at }}</p>
+        </div>
+        
+        <h3>Description</h3>
+        <pre>{{ alert.description }}</pre>
+        
+        {% if alert.recommendations %}
+        <h3>Recommendations</h3>
+        <ul>
+            {% for rec in alert.recommendations %}
+            <li>{{ rec }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        
+        <p style="text-align: center; margin-top: 30px;">
+            <a href="{{ dashboard_url }}" class="button">View in Dashboard</a>
+        </p>
+    </div>
+    <div class="footer">
+        <p>WiFi Threat Detection System</p>
+        <p>This is an automated alert notification.</p>
+    </div>
+</body>
+</html>
